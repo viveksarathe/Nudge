@@ -1,6 +1,8 @@
 # Nudge
 
-> Privacy-first desktop productivity app — Pomodoro timer, task manager, and AI-powered daily summaries. Your data never leaves your device.
+> Privacy-first desktop productivity app — Pomodoro timer, task manager, and AI-powered daily summaries. The activity monitor runs on your device. If you request a Gemini summary, the app sends the summary prompt to Google.
+
+For the version with local Ollama summaries, see [Nudge Ship to Scale](https://github.com/KillerMeritus/Nudge-ship-to-scale). This repository documents the original implementation.
 
 Built with **Tauri + React** (frontend) and **Python FastAPI** (backend). macOS and Windows.
 
